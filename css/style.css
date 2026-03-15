@@ -1,0 +1,189 @@
+:root
+{
+    --background-color: #000000;
+    --primary-color: #008fff;
+    --secondary-color: #fff000;
+    --tertiary-color: #ff0000;
+    --text-color: #ffffff;
+    --secondary-text-color: #000000;
+    --base-font: "Comic Sans MS", cursive, sans-serif;
+}
+
+body
+{
+    background-color: var(--background-color);
+    color: var(--text-color);
+    font-family: var(--base-font);
+    margin: 0;
+    padding: 0;
+}
+
+.corpo{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+}
+
+.header{
+    width: 100%;
+    height: 5vw;
+    background-color: var(--background-color);
+    position: fixed;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1001;
+}
+
+nav{
+    width: 100%;
+    height: 4vw;
+    background-color: var(--background-color);
+    position: fixed;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1002;
+    
+}
+
+.menu{
+    list-style: none;
+    display: flex;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    top: 0;
+    padding: 0;
+}
+
+.menu>li>a{
+    color: var(--text-color);
+    text-decoration: none;
+    padding: 1em;
+    display: inline-block;
+    background-color: var(--primary-color);
+    transition: background-color 0.3s, color 0.3s;
+    font-weight: bold;
+}
+
+.menu>li>a:hover{
+    background-color: var(--secondary-color);
+    color: var(--secondary-text-color);
+    scale: 1.1;
+}
+
+.menu>li>a:active{
+    background-color: #ffee00af;
+    color: var(--secondary-text-color);
+    scale: 0.9;
+}
+
+.logo{
+    position: absolute;
+    top: 0;
+    left: 10px;
+    border-radius: 100%;
+    height: 2.7em;
+    width: auto;
+    border: var(--primary-color) 2px solid;
+}
+
+.logo:hover{
+    border-color: var(--secondary-color);
+    transform: scale(1.1);
+    transition: transform 0.3s;
+}
+
+main{
+    background-color: var(--secondary-color);
+    color:var(--secondary-text-color)
+}
+
+main h2{
+    font-size: 0.8em;
+}
+
+.banner {
+    width: 100%;
+    height: auto;
+    text-align: center;
+    margin-top: 5vw; /* Adjust based on header height */
+    text-align:center;
+    color: var(--text-color);
+    font-size:80%;
+    line-height:25%;
+}
+.banner img {
+    width: 100%;
+    height: 250px;
+}
+.center {
+    color: var(--primary-color);
+    width: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    position: absolute;
+    top: 30%;
+    left: 50%;
+    transform: translate(-50%, -70%);
+    text-align: center;
+    z-index: 1000;
+}
+
+.center p{
+    color: var(--text-color);
+    font-size: 1.5em;
+}
+
+.container {
+    background-color: var(--background-color);
+    margin: 1vw auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: var(--text-color);
+}
+
+.tabela{
+    margin-top: 2em;
+    margin-bottom: 1em ;
+    text-align: center;
+    width: 80%;
+    position: relative;
+    padding: 0;
+}
+.tabela> article{
+    background-color: var(--background-color);
+    border-color: var(--secondary-color);
+    border: 4px double var(--secondary-color);
+    width:25%;
+    display:table-cell;
+    margin:2%;
+    overflow:auto;
+}
+.tabela> article >.tagline{
+    font-weight:bold;
+}
+.tabela> article >img{
+    width:100%;
+    height: 170px;
+}
+.tabela> article > a{
+    background-color: var(--primary-color);
+    color: var(--text-color);
+    text-decoration: none;
+    padding: 0.5em;
+    display: block;
+    margin: 0.5em;
+    border-radius: 5px;
+    transition: background-color 0.3s, color 0.3s;
+    cursor: pointer;
+}
+
+.tabela> article > a:hover{
+    background-color: var(--secondary-color);
+    color: var(--secondary-text-color);
+}  

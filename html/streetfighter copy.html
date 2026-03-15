@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Street Fighter Roster</title>
+  <style>
+    body {
+      background-color: #111;
+      color: #fff;
+      font-family: 'Arial', sans-serif;
+      text-align: center;
+    }
+    .roster {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      margin-top: 50px;
+    }
+    .character {
+      cursor: pointer;
+      transition: transform 0.3s;
+    }
+    .character:hover {
+      transform: scale(1.1);
+    }
+    #selected {
+      text-transform:uppercase;
+      margin-top: 40px;
+    }
+    #selected img {
+      width: 300px;
+      height: auto;
+    }
+    #selected h2 {
+      margin-top: 10px;
+      font-size: 24px;
+    }
+    .selected,
+    .selected:hover,
+    .selected img{
+      height: 100px;
+      width: 100px;
+      border: yellow solid 3px;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Escolha seu lutador!</h1>
+
+  <div class="roster" id="roster">
+    <img src="../img/streetfighter/ryu.jpg" alt="Ryu" class="character" id="ryu">
+    <img src="../img/streetfighter/chunli.jpg" alt="Chun-Li" class="character" id="chunli">
+    <img src="../img/streetfighter/sakura.jpg" alt="Sakura" class="character" id="sakura">
+    <img src="../img/streetfighter/ken.jpg" alt="Ken" class="character" id="ken">
+    <img src="../img/streetfighter/blanka.jpg" alt="Blanka" class="character" id="blanka">
+    <img src="../img/streetfighter/cammy.jpg" alt="Cammy" class="character" id="cammy">
+  </div>
+
+  <div id="selected"></div>
+
+  <script>
+    const characters = document.querySelectorAll(".character");
+    let selection = []
+    characters.forEach(cc => {
+      cc.addEventListener("click", function (event) {
+        const id = event.target.id;
+        event.target.className = ('selected')
+        event.target.src = `../img/streetfighter/${id}2.jpg`
+        selection.push(event.target)
+        if (selection.length > 1) {
+          const anterior = selection[selection.length - 2];
+          const idAnterior = anterior.id;
+          anterior.src = `../img/streetfighter/${idAnterior}.jpg`;
+          anterior.classList.remove('selected');
+          if (idAnterior == id){
+            event.target.src = `../img/streetfighter/${id}2.jpg`
+            event.target.className = ('selected')
+          }
+        }
+        document.getElementById("selected").innerHTML = `${id}`
+        console.log(selection)
+      });
+    });
+  </script>
+
+</body>
+</html>

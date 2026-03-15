@@ -1,0 +1,69 @@
+<html> 
+    <!doctype html>
+<meta charset= "utf-8">
+    <head>
+        
+        <title> Caixa de checagem </title >
+       
+    </head>
+    <body> 
+        <center>
+<img src="../img/R.jpg" width="13%"> 
+<img src="../img/r2.png" width="13%"> 
+<img src="../img/r3.png" width="10%">
+        <h1>Caixa de checagem</h1> 
+        <form>
+            <input type = "checkbox" name ="ckblinguangens" value = "php" checked>PHP</br>
+            <input type = "checkbox" name = "ckblinguangens" value = "html">HTML <br>
+            <input type = "button" name = "btnEnviar" value = "Cadastrar"> <br>
+            <input type = "submit" name = "btnEnviar" value = "Cadastrar"> <br>
+            <input type = "reset" name = "btnEnviar" value = "Limpar"> <br>
+            <br>
+            <h1>Email</h1>
+            <input  type="email" name="emlEmail" size="40" maxlength="100" placeholder="Informe seu e-mail"> <br>
+            <input type="submit" value="Enviar"><br><br>
+            <h1>Escala</h1>
+          Basico  <input type="range" name="rnglngles" min="0" max="10" step="5"> Avançado <br><br>
+          <h1>Cor</h1>
+          <input type="color" name="clrCor" value="000000">
+          <br><br>
+          <h1>Calendario</h1>
+          <input type="date" name="dteDataNasc"><Br> <br>
+            <h1>Arquivo</h1>
+          <input type="file" name="fleArquivo"> <br> <br>
+          <h1>Numero</h1>
+          <input type="number" name="nbrNumero" min="0" max="10"><br><br>
+          <h1>Cidade:</h1>
+          <input type ="text" name="txtCidade" list ="cidades">
+          <datalist id="cidades">
+            <option value="Santa Bárbara d'Oeste"></option>
+            <option value="Hortolandia"></option>
+            <option value="Sumaré"></option>
+            <option value="Campinas"></option>
+            <option value="Capivari"></option>
+          </datalist><br> <Br>
+            <h1>Estado:</h1>
+            <select name="sltEstado">
+                <option value="SP">São Paulo</option>
+                <option value="RJ">Rio de Janeiro</option>
+                <option value="MG">Minas Gerais</option>
+                <option value="BA">Bahia</option>
+            </select><br> <br>
+            <h1>Região</h1>
+            <select name="sltEstado">
+                <optgroup label="Sudeste">
+                    <option value="SP">São Paulo</option>
+                <option value="RJ">Rio de Janeiro</option>
+                <option value="MG">Minas Gerais</option>
+                <option value="BA">Bahia</option>
+                </optgroup>
+                <optgroup label="Sul">
+                    <option value="PR">Paraná</option>
+                <option value="SC">Santa Catarina</option>
+                <option value="RS">Rio Grande do Sul</option>
+                </optgroup>
+            </select>
+        </form>
+    </center>
+        </body>
+</html>

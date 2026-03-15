@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8" />
+    <title>Paragrafos</title>
+    <style>
+        #center{
+            text-align: center; /*Alinha ao centro*/
+        }
+        #justificado{
+            text-align: justify; /*Justifica o texto*/
+        }
+        #left{
+            text-align: left; /*Alinha a esquerda*/
+        }
+        #right{
+            text-align: right; /*Alinha a direita*/
+        }
+        #negrito{
+            font-weight: bold; /*deixa o texto em negrito*/
+        }
+        #italico{
+            font-style: italic; /*deixa o texto em italico*/
+        }
+        .t1{ 
+            text-decoration:overline;
+        }
+        .t2{ 
+            text-decoration:underline;
+        }
+        .t3{
+            text-decoration: line-through;
+        }
+        .t4{
+            text-decoration:line-through double #ff0000;
+        }
+        .t5{
+            text-decoration:overline dashed darkblue;
+        }
+        .t6{
+            text-decoration:underline dotted rgb(0, 255, 0);
+        }
+        .t7{
+            text-decoration:line-through solid rebeccapurple;
+        }
+        .t8{
+            text-decoration:underline wavy orange;
+        }
+        .t9{
+            text-decoration:none;
+        }
+        .caps{
+            text-transform: uppercase;
+            text-indent: 90px;
+        }
+        .mins{
+            text-transform: lowercase;
+            text-indent: 70px;
+        }
+        .capt{
+            text-transform: capitalize;
+            text-indent: 50px;
+        }
+        .sinto{
+            text-shadow: 7px 8px 4px rgb(153, 0, 255);
+        }
+        #spaco{
+            text-align: center;
+            word-spacing: 70px;
+        }
+        #lspaco{
+            text-align: center;
+            letter-spacing: 30px;
+            
+            background-image: linear-gradient( rgb(238, 255, 0),rgba(68, 223, 30, 0.7), rgba(240, 53, 156, 0.5), rgba(146, 68, 209, 0.3));
+        }
+        span{
+            background-color: blueviolet;
+        }
+    </style>
+</head>
+<body style="background-image:url(https://i.imgflip.com/1gj8yr.gif);">
+    <center>
+    <p id="spaco">Eu adoro <p id="lspaco">cheeseburguer<p></p>
+    <h1 class="sinto">Linhas</h1>
+    <h2 class="t1">cebolitos</h2>
+    <h3 class="t2">cebolitos</h3>
+    <h4 class="t3">cebolitos</h4>
+    <h5 class="t4">cebolitos</h5>
+    <h6 class="t5">cebolitos</h6>
+    <h6 class="t6">cebolitos</h6>
+    <h6 class="t7">cebolitos</h6>
+    <h6 class="t8">cebolitos</h6>
+    <h6 class="t9">cebolitos</h6>
+    <h1 class="sinto">Letras ona</h1>
+    <h2 class="caps">cebolitos cebolitos</h2>
+    <h3 class="mins">cebolitos cebolitos</h3>
+    <h4 class="capt">cebolitos cebolitos</h4>
+    <h1 class="sinto">Alinhamento de texto</h1>
+    <h2 id="center", id="negrito">Centralizado</h2>
+    <p id="center", id="italico">Eu adoro pintar o cabelo, a barba e o bigode.</p>
+    <h2 id="right", id="negrito">Direita</h2>
+    <p id="right", id="italico">Eu adoro pintar o cabelo, a barba e o bigode.</p>
+    <h2 id="justificado", id="negrito">Justificado</h2>
+    <p id="justificado", id="italico">Eu adoro pintar o cabelo, a barba e o bigode. Eu adoro pintar o cabelo, a barba e o bigode. Eu adoro pintar o cabelo, a barba e o bigode. Eu adoro pintar o cabelo, a barba e o bigode. Eu adoro pintar o cabelo, a barba e o bigode. Eu adoro pintar o cabelo, a barba e o bigode. Eu adoro pintar o cabelo, a barba e o bigode. Eu adoro pintar o cabelo, a barba e o bigode. Eu adoro pintar o cabelo, a barba e o bigode. Eu adoro pintar o cabelo, a barba e o bigode. Eu adoro pintar o cabelo, a barba e o bigode. Eu adoro pintar o cabelo, a barba e o bigode. Eu adoro pintar o cabelo, a barba e o bigode. Eu adoro pintar o cabelo, a barba e o bigode.Eu adoro pintar o cabelo, a barba e o bigode. Eu adoro pintar o cabelo, a barba e o bigode.</p>
+    <h2 id="left", id="negrito">Esquerda/padrão</h2>
+    <p id="left", id="italico">Eu adoro pintar o cabelo, a barba e o bigode. Eu adoro pintar o cabelo, a barba e o bigode. Eu adoro pintar o cabelo, a barba e o bigode. Eu adoro pintar o cabelo, a barba e o bigode. Eu adoro pintar o cabelo, a barba e o bigode. Eu adoro pintar o cabelo, a barba e o bigode.Eu adoro pintar o cabelo, a barba e o bigode. Eu adoro pintar o cabelo, a barba e o bigode.</p>
+    </center>
+    <h2>Normal</h2>
+    <p>Eu adoro pintar o cabelo, a barba e o bigode. Eu adoro pintar o cabelo, a barba e o bigode. Eu adoro pintar o cabelo, a barba e o bigode. Eu adoro pintar o cabelo, a barba e o bigode. Eu adoro pintar o cabelo, a barba e o bigode. Eu adoro pintar o cabelo, a barba e o bigode.Eu adoro pintar o cabelo, a barba e o bigode. Eu adoro pintar o cabelo, a barba e o bigode.</p>
+    <p style="background-color: greenyellow;">Eu adoro <span>pintar</span> o cabelo, a barba e o bigode. Eu adoro <span>pintar</span> o cabelo, a barba e o bigode. Eu adoro <span>pintar</span> o cabelo, a barba e o bigode. Eu adoro <span>pintar</span> o cabelo, a barba e o bigode. Eu adoro <span>pintar</span> o cabelo, a barba e o bigode. Eu adoro <span>pintar</span> o cabelo, a barba e o bigode. Eu adoro <span>pintar</span> o cabelo, a barba e o bigode. Eu adoro <span>pintar</span> o cabelo, a barba e o bigode.</p>
+</body>
+</html>

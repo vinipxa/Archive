@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Street Fighter Roster</title>
+  <style>
+    body {
+      background-color: #111;
+      color: #fff;
+      font-family: 'Arial', sans-serif;
+      text-align: center;
+    }
+    .roster {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      margin-top: 50px;
+    }
+    .character {
+      cursor: pointer;
+      transition: transform 0.3s;
+    }
+    .character:hover {
+      transform: scale(1.1);
+    }
+    #selected {
+      margin-top: 40px;
+    }
+    #selected img {
+      width: 300px;
+      height: auto;
+    }
+    #selected h2 {
+      margin-top: 10px;
+      font-size: 24px;
+    }
+    .selected,
+    .selected:hover{
+      height: 100px;
+      width: 100px;
+      border: yellow solid 3px;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Escolha seu lutador!</h1>
+
+  <div class="roster" id="roster">
+    <img src="../img/streetfighter/ryu.jpg" alt="Ryu" class="character" id="ryu" onclick="ryu()">
+    <img src="../img/streetfighter/chunli.jpg" alt="Chun-Li" class="character" id="chunli" onclick="chunli()">
+    <img src="../img/streetfighter/sakura.jpg" alt="Sakura" class="character" id="sakura" onclick="sakura()">
+    <img src="../img/streetfighter/ken.jpg" alt="Ken" class="character" id="ken" onclick="ken()">
+    <img src="../img/streetfighter/blanka.jpg" alt="Blanka" class="character" id="blanka" onclick="blanka()">
+    <img src="../img/streetfighter/cammy.jpg" alt="Cammy" class="character" id="cammy" onclick="cammy()">
+  </div>
+
+  <div id="selected"></div>
+
+  <script>
+    const cammy1 = document.getElementById('cammy')
+    const blanka1 = document.getElementById('blanka')
+    const ken1 = document.getElementById('ken')
+    const sakura1 = document.getElementById('sakura')
+    const chunli1 = document.getElementById('chunli')
+    const ryu1 = document.getElementById('ryu')
+    const selected = document.getElementById('selected')
+
+    function cammy(){
+      cammy1.src='../img/streetfighter/cammy2.jpg'
+      cammy1.className='selected'
+      selected.innerHTML='<h2>cammy selecionada</h2>'
+      blanka1.className='character'
+      blanka1.src='../img/streetfighter/blanka.jpg'
+      ken1.className='character'
+      ken1.src='../img/streetfighter/ken.jpg'
+      sakura1.className='character'
+      sakura1.src='../img/streetfighter/sakura.jpg'
+      chunli1.className='character'
+      chunli1.src='../img/streetfighter/chunli.jpg'
+      ryu1.className='character'
+      ryu1.src='../img/streetfighter/ryu.jpg'
+    }
+
+    function blanka(){
+      blanka1.src='../img/streetfighter/blanka2.jpg'
+      blanka1.className='selected'
+      selected.innerHTML='<h2>Blanka selecionado</h2>'
+      cammy1.className='character'
+      cammy1.src='../img/streetfighter/cammy.jpg'
+      ken1.className='character'
+      ken1.src='../img/streetfighter/ken.jpg'
+      sakura1.className='character'
+      sakura1.src='../img/streetfighter/sakura.jpg'
+      chunli1.className='character'
+      chunli1.src='../img/streetfighter/chunli.jpg'
+      ryu1.className='character'
+      ryu1.src='../img/streetfighter/ryu.jpg'
+    }
+    function ken(){
+      ken1.src='../img/streetfighter/ken2.jpg'
+      ken1.className='selected'
+      selected.innerHTML='<h2>Ken selecionado</h2>'
+      cammy1.className='character'
+      cammy1.src='../img/streetfighter/cammy.jpg'
+      blanka1.className='character'
+      blanka1.src='../img/streetfighter/blanka.jpg'
+      sakura1.className='character'
+      sakura1.src='../img/streetfighter/sakura.jpg'
+      chunli1.className='character'
+      chunli1.src='../img/streetfighter/chunli.jpg'
+      ryu1.className='character'
+      ryu1.src='../img/streetfighter/ryu.jpg'
+    }
+    function sakura(){
+      sakura1.src='../img/streetfighter/sakura2.jpg'
+      sakura1.className='selected'
+      selected.innerHTML='<h2>Sakura selecionada</h2>'
+      cammy1.className='character'
+      cammy1.src='../img/streetfighter/cammy.jpg'
+      blanka1.className='character'
+      blanka1.src='../img/streetfighter/blanka.jpg'
+      ken1.className='character'
+      ken1.src='../img/streetfighter/ken.jpg'
+      chunli1.className='character'
+      chunli1.src='../img/streetfighter/chunli.jpg'
+      ryu1.className='character'
+      ryu1.src='../img/streetfighter/ryu.jpg'
+    }
+    
+    function chunli(){
+      chunli1.src='../img/streetfighter/chunli2.jpg'
+      chunli1.className='selected'
+      selected.innerHTML='<h2>Chunli selecionada</h2>'
+      cammy1.className='character'
+      cammy1.src='../img/streetfighter/cammy.jpg'
+      blanka1.className='character'
+      blanka1.src='../img/streetfighter/blanka.jpg'
+      ken1.className='character'
+      ken1.src='../img/streetfighter/ken.jpg'
+      sakura1.className='character'
+      sakura1.src='../img/streetfighter/sakura.jpg'
+      ryu1.className='character'
+      ryu1.src='../img/streetfighter/ryu.jpg'
+    }
+    function ryu(){
+      ryu1.src='../img/streetfighter/ryu2.jpg'
+      ryu1.className='selected'
+      selected.innerHTML='<h2>Ryu selecionado</h2>'
+      cammy1.className='character'
+      cammy1.src='../img/streetfighter/cammy.jpg'
+      blanka1.className='character'
+      blanka1.src='../img/streetfighter/blanka.jpg'
+      sakura1.className='character'
+      sakura1.src='../img/streetfighter/sakura.jpg'
+      ken1.className='character'
+      ken1.src='../img/streetfighter/ken.jpg'
+      chunli1.className='character'
+      chunli1.src='../img/streetfighter/chunli.jpg'
+    }
+  </script>
+
+</body>
+</html>

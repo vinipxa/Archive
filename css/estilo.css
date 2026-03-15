@@ -1,0 +1,137 @@
+@charset "utf-8";
+body{
+    background-color: #008cff
+}
+.corpo{
+    margin: 0% 10% 5% 10%;
+        background-color:rgb(0, 0, 0);
+}
+.header {
+margin:5%;
+Text-align:center;
+}
+
+.logo{
+ display: inline-block;
+    height: 6em;
+}
+.navmenu{
+    display: inline-block;
+        padding:0;
+    list-style: none;
+    text-align: left;
+    font-size: 1.1ww;
+}
+.navmenu>Li{
+    float: left;
+}
+            .navmenu > li > a:link,
+a:visited{
+    display:block;
+    font-weight:bold;
+    color:rgb(0, 0, 0);
+    background-color:#0088ff;
+    text-align:center;
+    padding:10px 20px;
+    text-decoration:none;
+    text-transform: uppercase;
+}
+   .navmenu> li >a:hover,
+a:active{
+    background-color:rgb(255, 247, 0);
+    color:rgb(0, 0, 0);
+
+}
+
+.container{
+    
+position:relative;
+    text-align:center;
+    color:rgb(229, 255, 0);
+    font-family:sans-serif;
+    font-size:80%;
+    line-height:25%;
+}
+.container>img{
+    width: 100%;
+}
+.center{
+    position: absolute;
+    top: 50%;
+        left:50%;
+        transform:translate(-50%,-50%)
+}
+.titulo{
+    text-align: center;
+    background-color: #ffff00;
+    color: rgb(0, 0, 0);
+    font-family: sans-serif;
+    font-size: 55%;
+}
+            .tabela{
+                text-align: center;
+                width: 100%;
+                position: relative;
+                padding: 1%;
+                height:35em;
+}
+.tabela> article{
+    background-color: white;
+    border-style: double;
+    border-color:rgb(255, 234, 0);
+    width:25%;
+    display:inline-grid;
+    margin:2%;
+    overflow:auto;
+}
+.tabela> article >.tagline{
+    font-weight:bold;
+}
+.tabela> article >img{
+    width:100%;
+}
+.especial{
+    width:100%;
+    display:inline-grid;
+    background-color:#f2ff00;
+    color:rgb(0, 0, 0);
+    text-align:justify;
+}
+.especial> p{
+    margin:3%;
+    font-size:30px
+}
+.imagem{
+    float:right;
+    padding:5%;
+    width:45%;
+}
+footer{
+    display:inline-block;
+    
+    text-align:center;
+    background-color:rgb(0, 0, 0);
+    color:white;
+}
+.imagemf{
+    width:5%;
+        margin:1%;
+}
+.copyright{
+    background-color:#ff0000;
+}
+a{
+    color:red;
+}
+a:visited{
+ color: #ff5757;
+}
+.redes a {
+    border: none;
+    background: none;
+    box-shadow: none;
+    text-decoration: none;
+}
+.navmenu a{
+    color:black !important;
+}

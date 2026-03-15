@@ -1,0 +1,177 @@
+╔════════════════════════════════════════════════════════════════════════════╗
+║                                                                              ║
+║             ✅ STYLES.CSS ATUALIZADO PARA TEMA MOSQUETEIRAS ✅              ║
+║                                                                              ║
+╚════════════════════════════════════════════════════════════════════════════╝
+
+📝 RESUMO DAS MUDANÇAS EM STYLES.CSS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🎨 PALETA DE CORES ATUALIZADA
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+   ANTES (Cores Clássicas)           →    AGORA (Tema Mosqueteiras)
+   ───────────────────────────────────────────────────────────────────
+   --primary-color: #008fff          →    #FF69B4 (Rosa Primário)
+   --secondary-color: #fff000        →    #A855F7 (Roxo Pastel)
+   --tertiary-color: #ff0000         →    #FF6B9D (Rosa Terciário)
+   
+   ✨ NOVAS CORES ADICIONADAS:
+      --primary-dark: #FF1493
+      --pastel-pink: #FFE6F0
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📷 BACKGROUND.JPG INTEGRADO
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+   HERO SECTION ANTES:
+   ┌──────────────────────────────────────────────────────┐
+   │ background: linear-gradient(to right, #000, #000);  │
+   │ (Preto puro sem imagem)                              │
+   └──────────────────────────────────────────────────────┘
+
+   HERO SECTION AGORA:
+   ┌──────────────────────────────────────────────────────────────────┐
+   │ background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), │
+   │             url('../img/musketeers/background.jpg')              │
+   │             center/cover no-repeat;                              │
+   │                                                                   │
+   │ ✨ Background.jpg agora aparece com overlay preto 60%            │
+   │    mantendo legibilidade do texto!                               │
+   └──────────────────────────────────────────────────────────────────┘
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🎯 ELEMENTOS PRINCIPAIS ATUALIZADOS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+   ✅ SCROLLBAR
+      • Mudado para rosa (#FF69B4) com roxo ao hover
+      • Filtro drop-shadow para destaque
+
+   ✅ NAVBAR
+      • Background gradiente escuro para melhor contraste
+      • Links em rosa com text-shadow elegante
+      • Hover com background rosa e glow effect
+
+   ✅ HERO SECTION
+      • Adiciona background.jpg com overlay preto
+      • Títulos em rosa pastel com text-shadow
+      • Efeito visual mais sofisticado
+
+   ✅ CATEGORIES GRID
+      • Border em rosa (#FF69B4)
+      • Cards com gradiente sutil rosa/roxo
+      • Hover effect melhorado com cores pastéis
+
+   ✅ PRODUCT CARDS
+      • Border em rosa com glow ao hover
+      • Background gradiente sutil
+      • Títulos em rosa, preços em rosa terciário
+      • Sombra rosa ao passar o mouse
+
+   ✅ BUTTONS
+      • Background gradiente rosa → roxo
+      • Box-shadow com cor rosa ao hover
+      • Scale transform interativo
+
+   ✅ FOOTER
+      • Gradient background escuro
+      • Título em rosa com text-shadow
+      • Links sociais com border rosa
+      • Hover effect em cor rosa
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+✨ NOVOS EFEITOS ADICIONADOS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+   🌟 Text-shadow em elementos principais
+      └─ Dá profundidade ao design
+
+   💫 Box-shadow com cores rosa/roxo
+      └─ Destaca elementos ao interagir
+
+   🔆 Filter drop-shadow em ícones
+      └─ Glow effect elegante
+
+   🎬 Animação pulse em títulos
+      └─ Section-title pisca suavemente (2s)
+
+   🎯 Hover effects melhorados
+      └─ Scale transform + shadow + cor coordenada
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📊 COMPARAÇÃO VISUAL
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+   ELEMENTO                ANTES           AGORA
+   ────────────────────────────────────────────────────────
+   Scrollbar               #fff000         #FF69B4 (Rosa)
+   Nav Links               #0ea5e9         #FF69B4 (Rosa)
+   Category Border         #fff000         #FF69B4 (Rosa)
+   Product Price           #fbbf24         #FF6B9D (Rosa Terciário)
+   Buttons                 #008fff         Gradiente Rosa→Roxo
+   Footer Title            #0ea5e9         #FF69B4 (Rosa)
+   Hero Title              Azul            Rosa Pastel (#FFE6F0)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🎨 PALETA COMPLETA DO ARQUIVO
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+   CSS Variables:
+   ├─ --primary-color:       #FF69B4 (Rosa principal)
+   ├─ --primary-dark:        #FF1493 (Rosa escuro)
+   ├─ --secondary-color:     #A855F7 (Roxo pastel)
+   ├─ --tertiary-color:      #FF6B9D (Rosa terciário)
+   ├─ --pastel-pink:         #FFE6F0 (Rosa muito claro)
+   ├─ --background-color:    #000000 (Preto - mantido)
+   └─ --text-color:          #ffffff (Branco - mantido)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📱 RESPONSIVIDADE MANTIDA
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+   ✅ Media Queries mantidas
+      • @media (max-width: 1024px) - Tablet
+      • @media (max-width: 768px)  - Mobile
+      • @media (max-width: 640px)  - Extra pequeno
+   
+   ✅ Todas as cores pastéis se adaptam bem em mobile
+   ✅ Background.jpg responsivo (cover)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🎯 RESULTADO FINAL
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+   ✨ Tema consistente com as 3 Mosqueteiras
+   ✨ Background.jpg como "preto de fundo" com overlay
+   ✨ Cores pastéis em todo o site
+   ✨ Efeitos visuais sofisticados e elegantes
+   ✨ Mantém a cor de fundo preta (#000000)
+   ✨ Totalmente responsivo
+   ✨ Compatível com todo o resto do site
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📄 ARQUIVO MODIFICADO
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+   Caminho: css/styles.css
+   Status: ✅ ATUALIZADO COM SUCESSO
+   Linhas: 825 total
+   Cores: Todas as referências atualizadas
+   Background: img/musketeers/background.jpg adicionado
+
+╔════════════════════════════════════════════════════════════════════════════╗
+║                                                                              ║
+║       🎉 STYLES.CSS PRONTO PARA O TEMA DAS MOSQUETEIRAS! 🎉                ║
+║                                                                              ║
+║              Background.jpg integrado como fundo escuro! ✨                 ║
+║                                                                              ║
+╚════════════════════════════════════════════════════════════════════════════╝
